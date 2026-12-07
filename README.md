@@ -1,10 +1,12 @@
 # XiaoMan
 
-XiaoMan 是 Windows x64 浏览器自动化工具，支持页面导航、JavaScript、元素定位、鼠标点击、等待响应、Cookie 和 Trace。通过 `import XiaoMan as xm` 使用。
+XiaoMan 是基于 Rust 驱动的 Windows x64 浏览器自动化工具，支持页面导航、JavaScript、元素定位、鼠标点击、等待响应、Cookie 和 Trace。通过 `import XiaoMan as xm` 使用。
 
 ## 安装与运行
 
 需要 Windows x64、Python 3.11 或更高版本。在要使用的 Python 环境中执行：
+
+&gt; **\[点击此处前往 Releases 下载最新编译版（含 exe 和依赖文件）]([https://github.com/kkkingoos/XiaoMan/releases)](<https://github.com/kkkingoos/XiaoMan/releases)**>)\*\*
 
 ```powershell
 cd D:\xiaoman-main
@@ -52,11 +54,11 @@ print(packet.value.status, packet.value.json())
 
 ## 配置
 
-| 文件 | 内容 |
-| --- | --- |
+| 文件                 | 内容                                     |
+| -------------------- | ---------------------------------------- |
 | `config/browser.ini` | 运行文件路径、输出根目录、命令行观察时长 |
-| `config/context.ini` | Trace、网络超时、代理、语言和字体 |
-| `config/page.ini` | 脚本超时、窗口尺寸、输入和滚动条 |
+| `config/context.ini` | Trace、网络超时、代理、语言和字体        |
+| `config/page.ini`    | 脚本超时、窗口尺寸、输入和滚动条         |
 
 配置文件使用 UTF-8。默认网络超时、脚本超时和命令行观察时长均为180秒；接口的 `timeout`、`wait_for_timeout` 使用毫秒。默认内窗口为1280×720，外窗口为1296×799。
 
@@ -83,12 +85,12 @@ with xm.launch(
 
 每次运行创建 `<输出根>/<日期时间>/goto/`。未指定 `output_root` 时，使用 `browser.ini`，默认是 `D:/temp/xiaoman`。
 
-| 输出位置 | 内容 |
-| --- | --- |
-| `trace/<上下文编号>/` | Trace 记录、索引和原始数据 |
+| 输出位置                  | 内容                                 |
+| ------------------------- | ------------------------------------ |
+| `trace/<上下文编号>/`     | Trace 记录、索引和原始数据           |
 | `resources/<上下文编号>/` | 本次实际采集的响应正文、图片等及索引 |
-| `session.log` | 运行诊断日志 |
-| `profile/`、`tmp/` | 本次运行的临时文件 |
+| `session.log`             | 运行诊断日志                         |
+| `profile/`、`tmp/`        | 本次运行的临时文件                   |
 
 配置文件开关位于 `context.ini` 的 `[trace] enabled = true`。代码传入的 `trace=True/False` 覆盖配置值；关闭记录使用 `browser.new_context(trace=False)`。
 
