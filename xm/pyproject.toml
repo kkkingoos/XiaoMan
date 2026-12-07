@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "XiaoMan"
+version = "0.1.0"
+description = "XiaoMan 浏览器自动化工具"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+xm-run = "XiaoMan._runner:cli"
+xm-trace = "XiaoMan.trace:main"
+
+[tool.setuptools]
+packages = ["XiaoMan"]
+
