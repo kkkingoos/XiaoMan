@@ -6,7 +6,7 @@ XiaoMan 是基于 Rust 驱动的 Windows x64 浏览器自动化工具，支持�
 
 需要 Windows x64、Python 3.11 或更高版本。在要使用的 Python 环境中执行：
 
-&gt; **\[点击此处前往 Releases 下载最新编译版（含 exe 和依赖文件）]([https://github.com/kkkingoos/XiaoMan/releases)](<https://github.com/kkkingoos/XiaoMan/releases)**>)\*\*
+> **[点击此处前往 Releases 下载最新编译版（含 exe 和依赖文件）](https://github.com/kkkingoos/XiaoMan/releases/tag/v0.1.0)**
 
 ```powershell
 cd D:\xiaoman-main
